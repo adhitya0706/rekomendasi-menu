@@ -1,0 +1,12 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff8f0;
+}
+
+.card-title {
+    color: #e65100;
+}
+
+.card {
+    border-radius: 15px;
+}
